@@ -1,0 +1,36 @@
+{
+  "framework": "Custom Security Framework",
+  "version": "1.0",
+  "controls": [
+    {
+      "control_id": "CUSTOM-01",
+      "control_name": "Security Awareness Training",
+      "requirement_text": "Policy must define mandatory security awareness training for all employees, including frequency, content topics, and completion tracking.",
+      "keywords": ["training", "awareness", "education", "phishing", "security culture"]
+    },
+    {
+      "control_id": "CUSTOM-02",
+      "control_name": "Third-Party Risk Management",
+      "requirement_text": "Policy must define vendor security assessment processes, contract requirements, and ongoing monitoring of third-party security posture.",
+      "keywords": ["vendor", "third-party", "supplier", "contractor", "outsourcing"]
+    },
+    {
+      "control_id": "CUSTOM-03",
+      "control_name": "Mobile Device Security",
+      "requirement_text": "Policy must define mobile device management requirements, BYOD policies, remote wipe capabilities, and mobile app security.",
+      "keywords": ["mobile", "byod", "smartphone", "tablet", "mdm"]
+    },
+    {
+      "control_id": "CUSTOM-04",
+      "control_name": "Cloud Security",
+      "requirement_text": "Policy must define cloud service usage requirements, data residency, shared responsibility model, and cloud access controls.",
+      "keywords": ["cloud", "saas", "iaas", "paas", "aws", "azure", "gcp"]
+    },
+    {
+      "control_id": "CUSTOM-05",
+      "control_name": "Network Segmentation",
+      "requirement_text": "Policy must define network segmentation strategy, DMZ requirements, VLAN usage, and inter-segment access controls.",
+      "keywords": ["network", "segmentation", "vlan", "dmz", "firewall", "zone"]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "framework": "ISO 27001:2013",
+  "version": "2013",
+  "controls": [
+    {
+      "control_id": "A.9.1",
+      "control_name": "Access Control Policy",
+      "requirement_text": "Policy must establish access control requirements based on business and security requirements. Include user access provisioning, privilege management, and access review procedures.",
+      "keywords": ["access", "control", "authorization", "privilege", "provisioning", "review"]
+    },
+    {
+      "control_id": "A.9.2",
+      "control_name": "User Access Management",
+      "requirement_text": "Policy must define user registration, de-registration, access rights assignment, and periodic access rights review processes.",
+      "keywords": ["user", "access", "registration", "account", "rights", "review"]
+    },
+    {
+      "control_id": "A.10.1",
+      "control_name": "Cryptographic Controls",
+      "requirement_text": "Policy must define cryptographic controls including encryption algorithms, key management, and usage of cryptographic techniques.",
+      "keywords": ["encryption", "cryptographic", "key", "cipher", "tls", "ssl"]
+    },
+    {
+      "control_id": "A.12.3",
+      "control_name": "Backup",
+      "requirement_text": "Policy must define backup procedures, backup frequency, retention periods, and restoration testing requirements.",
+      "keywords": ["backup", "restore", "retention", "recovery", "archive"]
+    },
+    {
+      "control_id": "A.12.6",
+      "control_name": "Technical Vulnerability Management",
+      "requirement_text": "Policy must define vulnerability assessment processes, patch management, and timely remediation of technical vulnerabilities.",
+      "keywords": ["vulnerability", "patch", "remediation", "scanning", "assessment"]
+    },
+    {
+      "control_id": "A.16.1",
+      "control_name": "Incident Management",
+      "requirement_text": "Policy must define incident response procedures, roles and responsibilities, reporting mechanisms, and evidence collection.",
+      "keywords": ["incident", "response", "reporting", "evidence", "forensics"]
+    },
+    {
+      "control_id": "A.17.1",
+      "control_name": "Business Continuity",
+      "requirement_text": "Policy must define business continuity planning, disaster recovery procedures, and testing requirements.",
+      "keywords": ["continuity", "disaster", "recovery", "bcp", "drp"]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "framework": "NIST Cybersecurity Framework",
+  "version": "1.1",
+  "controls": [
+    {
+      "control_id": "ID.AM",
+      "control_name": "Asset Management",
+      "requirement_text": "Policy must define processes for identifying and managing physical devices, systems, software platforms, and data. Include asset inventory, ownership, and criticality classification.",
+      "keywords": ["asset", "inventory", "device", "system", "hardware", "software", "classification"]
+    },
+    {
+      "control_id": "ID.RA",
+      "control_name": "Risk Assessment",
+      "requirement_text": "Policy must define risk assessment methodology including threat identification, vulnerability assessment, impact analysis, and risk treatment processes.",
+      "keywords": ["risk", "assessment", "threat", "vulnerability", "impact", "likelihood"]
+    },
+    {
+      "control_id": "PR.AC",
+      "control_name": "Access Control",
+      "requirement_text": "Policy must define identity management, authentication mechanisms, least privilege principles, account lifecycle management, and access review processes.",
+      "keywords": ["access", "authentication", "authorization", "privilege", "identity", "account", "mfa", "password"]
+    },
+    {
+      "control_id": "PR.DS",
+      "control_name": "Data Security",
+      "requirement_text": "Policy must define data classification, encryption requirements for data at rest and in transit, backup procedures, and secure disposal methods.",
+      "keywords": ["data", "encryption", "backup", "classification", "confidential", "disposal", "retention"]
+    },
+    {
+      "control_id": "PR.MA",
+      "control_name": "Maintenance",
+      "requirement_text": "Policy must define patch management processes, vulnerability scanning schedules, update procedures, and maintenance windows.",
+      "keywords": ["patch", "update", "maintenance", "vulnerability", "scanning", "remediation"]
+    },
+    {
+      "control_id": "DE.CM",
+      "control_name": "Continuous Monitoring",
+      "requirement_text": "Policy must define logging requirements, continuous monitoring processes, security event detection, and audit trail retention.",
+      "keywords": ["monitoring", "logging", "audit", "detection", "siem", "alert", "surveillance"]
+    },
+    {
+      "control_id": "RS.RP",
+      "control_name": "Incident Response",
+      "requirement_text": "Policy must define incident detection procedures, reporting mechanisms, response team roles, escalation paths, and containment strategies.",
+      "keywords": ["incident", "response", "detection", "reporting", "escalation", "containment", "breach"]
+    },
+    {
+      "control_id": "RC.RP",
+      "control_name": "Recovery Planning",
+      "requirement_text": "Policy must define disaster recovery procedures, business continuity plans, backup restoration processes, and recovery time objectives.",
+      "keywords": ["recovery", "disaster", "continuity", "restoration", "backup", "rto", "rpo"]
+    }
+  ]
+}

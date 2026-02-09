@@ -1,0 +1,46 @@
+NIST CYBERSECURITY FRAMEWORK - CONTROL CHECKLIST
+
+ID.AM-1: Asset Management - Physical Devices
+Policy must define processes for identifying and managing physical devices and systems. Include asset inventory procedures, device ownership assignment, and criticality classification. Organizations shall maintain an up-to-date inventory of all hardware assets including servers, workstations, mobile devices, and network equipment.
+
+ID.AM-2: Asset Management - Software Platforms
+Policy must define processes for identifying and managing software platforms and applications. Include software inventory, licensing management, and version control. Organizations shall track all installed software, maintain license compliance, and document approved software lists.
+
+ID.RA-1: Risk Assessment Process
+Policy must define risk assessment methodology including threat identification, vulnerability assessment, impact analysis, and risk treatment processes. Organizations shall conduct regular risk assessments, document findings, and implement risk mitigation strategies based on business priorities.
+
+PR.AC-1: Access Control - Identity Management
+Policy must define identity management processes including user provisioning, authentication mechanisms, and identity verification. Organizations shall implement strong authentication methods, manage user identities throughout their lifecycle, and enforce least privilege principles.
+
+PR.AC-2: Access Control - Physical Access
+Policy must define physical access control requirements for facilities, data centers, and restricted areas. Organizations shall implement badge systems, visitor management, and physical security monitoring to protect critical assets.
+
+PR.DS-1: Data Security - Data at Rest
+Policy must define encryption requirements for data at rest including encryption algorithms, key management procedures, and secure storage practices. Organizations shall encrypt sensitive data stored on servers, databases, and backup media using industry-standard encryption methods.
+
+PR.DS-2: Data Security - Data in Transit
+Policy must define encryption requirements for data in transit including TLS/SSL protocols, VPN usage, and secure communication channels. Organizations shall protect data transmitted over networks using strong encryption and secure protocols.
+
+PR.DS-3: Data Security - Asset Management
+Policy must define data classification schemes, handling procedures, and retention requirements. Organizations shall classify data based on sensitivity, implement appropriate controls for each classification level, and establish data retention and disposal procedures.
+
+PR.MA-1: Maintenance - Patch Management
+Policy must define patch management processes including vulnerability scanning schedules, patch testing procedures, update deployment timelines, and emergency patching protocols. Organizations shall regularly scan for vulnerabilities, test patches before deployment, and maintain patch compliance metrics.
+
+DE.CM-1: Detection - Continuous Monitoring
+Policy must define continuous monitoring requirements including logging standards, security event detection, SIEM implementation, and alert response procedures. Organizations shall monitor network traffic, system logs, and security events in real-time to detect potential threats.
+
+DE.CM-2: Detection - Anomaly Detection
+Policy must define anomaly detection processes including baseline establishment, deviation monitoring, and automated alerting. Organizations shall establish normal behavior baselines and implement systems to detect and alert on anomalous activities.
+
+RS.RP-1: Response Planning - Incident Response
+Policy must define incident response procedures including detection mechanisms, reporting channels, response team roles, escalation paths, and containment strategies. Organizations shall maintain an incident response plan, conduct regular drills, and document lessons learned.
+
+RS.CO-1: Response Communications
+Policy must define incident communication procedures including internal notifications, external reporting requirements, and stakeholder communications. Organizations shall establish communication protocols for security incidents and maintain contact lists for key personnel.
+
+RC.RP-1: Recovery Planning - Disaster Recovery
+Policy must define disaster recovery procedures including backup strategies, restoration processes, recovery time objectives (RTO), and recovery point objectives (RPO). Organizations shall maintain disaster recovery plans, test recovery procedures regularly, and document recovery capabilities.
+
+RC.CO-1: Recovery - Business Continuity
+Policy must define business continuity planning including critical business function identification, continuity strategies, and testing requirements. Organizations shall develop business continuity plans, identify critical dependencies, and conduct regular continuity exercises.
